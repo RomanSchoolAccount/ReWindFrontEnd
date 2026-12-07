@@ -28,6 +28,11 @@
 		<BuildDependency Project="../flutter/flutter_assemble.vcxproj"/>
 		<BuildDependency Project="../flutter/flutter_wrapper_plugin.vcxproj"/>
 	</Project>
+	<Project Path="../plugins/file_selector_windows/file_selector_windows_plugin.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="33bb55d9-20e2-300a-814b-4ac354828cfe">
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../flutter/flutter_assemble.vcxproj"/>
+		<BuildDependency Project="../flutter/flutter_wrapper_plugin.vcxproj"/>
+	</Project>
 	<Project Path="../flutter/flutter_assemble.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6acc1a24-d39b-359a-a3cd-7d846cc19441">
 		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
 	</Project>
@@ -43,6 +48,7 @@
 		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
 		<BuildDependency Project="../plugins/app_links/app_links_plugin.vcxproj"/>
 		<BuildDependency Project="../plugins/audioplayers_windows/audioplayers_windows_plugin.vcxproj"/>
+		<BuildDependency Project="../plugins/file_selector_windows/file_selector_windows_plugin.vcxproj"/>
 		<BuildDependency Project="../flutter/flutter_assemble.vcxproj"/>
 		<BuildDependency Project="../flutter/flutter_wrapper_app.vcxproj"/>
 		<BuildDependency Project="../plugins/url_launcher_windows/url_launcher_windows_plugin.vcxproj"/>

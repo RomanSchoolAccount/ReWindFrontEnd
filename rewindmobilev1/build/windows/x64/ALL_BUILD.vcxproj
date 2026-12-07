@@ -149,6 +149,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{C312BBE5-4C3A-3584-8254-7932D09DF82C}</Project>
       <Name>audioplayers_windows_plugin</Name>
     </ProjectReference>
+    <ProjectReference Include="C:\wamp64\www\rewind\rewindmobilev1\build\windows\x64\plugins\file_selector_windows\file_selector_windows_plugin.vcxproj">
+      <Project>{33BB55D9-20E2-300A-814B-4AC354828CFE}</Project>
+      <Name>file_selector_windows_plugin</Name>
+    </ProjectReference>
     <ProjectReference Include="C:\wamp64\www\rewind\rewindmobilev1\build\windows\x64\flutter\flutter_wrapper_app.vcxproj">
       <Project>{61B3C953-3B3A-3518-A24C-B1B19771D988}</Project>
       <Name>flutter_wrapper_app</Name>

@@ -279,6 +279,15 @@ audioplayers_windows_IS_TOP_LEVEL:STATIC=OFF
 audioplayers_windows_SOURCE_DIR:STATIC=C:/wamp64/www/rewind/rewindmobilev1/windows/flutter/ephemeral/.plugin_symlinks/audioplayers_windows/windows
 
 //Value Computed by CMake
+file_selector_windows_BINARY_DIR:STATIC=C:/wamp64/www/rewind/rewindmobilev1/build/windows/x64/plugins/file_selector_windows
+
+//Value Computed by CMake
+file_selector_windows_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+file_selector_windows_SOURCE_DIR:STATIC=C:/wamp64/www/rewind/rewindmobilev1/windows/flutter/ephemeral/.plugin_symlinks/file_selector_windows/windows
+
+//Value Computed by CMake
 jni_BINARY_DIR:STATIC=C:/wamp64/www/rewind/rewindmobilev1/build/windows/x64/plugins/jni
 
 //Value Computed by CMake
@@ -418,7 +427,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MT
 CMAKE_MT-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=8
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=9
 //Platform information initialized
 CMAKE_PLATFORM_INFO_INITIALIZED:INTERNAL=1
 //noop for ranlib
